@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Simulacijski prototip digitalnog blizanca pametnog raskrižja.">
+  <title>Digitalni blizanac pametnog raskrižja</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <div class="brand-icon">↗</div>
+      <div>
+        <p class="eyebrow">SIMULACIJSKI PROTOTIP</p>
+        <h1>Digitalni blizanac pametnog raskrižja</h1>
+        <p class="subtitle">Adaptivno upravljanje prometom · Četverokrako raskrižje</p>
+      </div>
+    </div>
+    <div class="header-meta"><span class="status-dot"></span> Lokalna simulacija <span class="meta-divider">|</span> Boris Vujica</div>
+  </header>
+
+  <main class="app-main">
+    <section id="dashboard" aria-label="Pregled stanja sustava"></section>
+
+    <div class="main-grid">
+      <section class="panel intersection-panel">
+        <div class="panel-heading">
+          <div><p class="eyebrow">VIZUALIZACIJA</p><h2>Prometno raskrižje</h2></div>
+          <span class="live-label"><span class="live-dot"></span> SIMULACIJA</span>
+        </div>
+        <div id="intersection"></div>
+        <div id="phase-info"></div>
+      </section>
+
+      <aside class="panel control-panel">
+        <div class="panel-heading">
+          <div><p class="eyebrow">KONTROLNI CENTAR</p><h2>Upravljanje simulacijom</h2></div>
+        </div>
+        <div id="controls"></div>
+      </aside>
+    </div>
+
+    <section class="panel explanation-panel">
+      <div class="panel-heading"><div><p class="eyebrow">LOGIKA SUSTAVA</p><h2>Kako prototip donosi odluke?</h2></div></div>
+      <div class="logic-grid">
+        <article class="logic-card"><span class="logic-number">01</span><h3>Prometni model</h3><p>Čuva simulirani broj vozila u četiri prometna smjera.</p></article>
+        <article class="logic-card"><span class="logic-number">02</span><h3>Upravljački modul</h3><p>Prema prometnom opterećenju određuje trajanje zelenog svjetla.</p></article>
+        <article class="logic-card"><span class="logic-number">03</span><h3>Semaforski model</h3><p>Prati faze semafora i sprječava istodobno zeleno na konfliktnim smjerovima.</p></article>
+        <article class="logic-card"><span class="logic-number">04</span><h3>Simulacija kvarova</h3><p>Kod kvara senzora aktivira se unaprijed definirani rezervni ciklus.</p></article>
+      </div>
+    </section>
+
+    <footer>Izrađeno za demonstraciju koncepta digitalnog blizanca. Ne upravlja stvarnim semaforima ni prometnom infrastrukturom.</footer>
+  </main>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
